@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A preview of SmartPath AI, a student workspace for marksheet analysis, study planning, and career exploration.">
+  <title>SmartPath AI · Project preview</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font: 100%/1.55 system-ui, sans-serif;
+      background: #102b2b;
+      color: #f5fcf5;
+    }
+    body {
+      margin: 0;
+      padding: clamp(24px, 7vw, 100px);
+      background: radial-gradient(ellipse at top right, #225e52, transparent 65%);
+    }
+    main { max-width: 70rem; margin: auto; }
+    .brand { margin: 0 0 2rem; font-weight: 700; }
+    h1 {
+      margin: 0;
+      font: 400 clamp(3rem, 8vw, 7rem)/.98 Georgia, serif;
+      letter-spacing: -.055em;
+    }
+    h1 em { display: block; color: #cbf4ac; }
+    .intro { max-width: 45ch; font-size: 1.15rem; }
+    .source {
+      display: inline-block;
+      margin: .5rem 0 2rem;
+      padding: .65rem 1rem;
+      border-radius: .6rem;
+      background: #cbf4ac;
+      color: #142e23;
+      font-weight: 700;
+    }
+    .tools {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+      gap: 1rem;
+    }
+    article {
+      padding: 1rem;
+      border: 1px solid #96b6aa;
+      border-radius: .8rem;
+      background: #123835;
+    }
+    article h3, article p { margin: 0; }
+    article p, .note { color: #d8e9e3; }
+    article p { margin-top: .4rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="brand">SmartPath AI</p>
+    <h1>Know what to <em>study next.</em></h1>
+    <p class="intro">Turn your marks into a study plan, explore careers that match your interests, and get help when you’re stuck.</p>
+    <a class="source" href="https://github.com/nishanghimire007-bit/SmartPath-AI">View source code and setup</a>
+    <section aria-labelledby="tools-title">
+      <h2 id="tools-title">Inside SmartPath</h2>
+      <div class="tools">
+        <article><h3>Marksheet Analysis</h3><p>Review your scores and see which subjects need more practice.</p></article>
+        <article><h3>Study Planner</h3><p>Build a revision timetable around your priorities.</p></article>
+        <article><h3>Career Guidance</h3><p>Explore career paths based on your interests and skills.</p></article>
+        <article><h3>AI Advisor</h3><p>Ask for help with a subject or your next study step.</p></article>
+      </div>
+    </section>
+    <p class="note">This page previews the project. To use the tools, follow the setup instructions in the repository.</p>
+  </main>
+</body>
+</html>
