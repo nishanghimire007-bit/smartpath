@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SmartPath AI - AI Chat Advisor</title><link rel="stylesheet" href="assets/css/figma.css"><link rel="stylesheet" href="assets/css/figma-app.css"><script type="module" src="assets/figma-app.js"></script></head><body data-screen="chat">
+<div class="content-stretch flex flex-col items-start relative size-full" data-node-id="1:771" style="background-image:linear-gradient(90deg, rgb(248, 249, 255) 0%, rgb(248, 249, 255) 100%), linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%)" data-name="SmartPath AI - AI Chat Advisor">
+      <div class="bg-[#f8f9ff] content-stretch flex flex-col items-start min-h-[1092px] pb-[24px] pt-[88px] px-[32px] relative shrink-0 w-full" id="main-content" role="main" data-node-id="1:772" data-name="Main">
+        <div class="content-stretch flex gap-[24px] h-[980px] items-start min-h-[640px] relative shrink-0 w-full" data-node-id="1:773" data-name="Container">
+          <div class="bg-white content-stretch drop-shadow-[0px_1px_1px_#0000000d] flex flex-col gap-[16px] h-full items-start p-[20px] relative rounded-[12px] shrink-0 w-[320px]" data-node-id="1:774" data-name="Aside - Left Sidebar: Conversations & Categorized Prompts">
+            <div class="bg-[#00609b] content-stretch drop-shadow-[0px_1px_1px_#0000000d] flex gap-[8px] items-center justify-center px-[16px] py-[12px] relative rounded-[8px] shrink-0 w-full" data-node-id="1:775" data-name="New Chat Trigger Button">
+              <div class="relative shrink-0 size-[18px]" data-node-id="1:776" data-name="Container">
+                <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/a2f34eed46d37e46.svg">
+              </div>
+              <div class="content-stretch flex flex-col items-center relative shrink-0" data-node-id="1:778" data-name="Container">
+                <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[14px] text-center text-white tracking-[0.14px] whitespace-nowrap" data-node-id="1:779">
+                  <p class="leading-[20px]">New Conversation</p>
+                </div>
+              </div>
+            </div>
+            <div class="content-stretch flex flex-[1_0_0] flex-col gap-[24px] items-start min-h-px overflow-auto pr-[4px] relative w-full" data-node-id="1:780" data-name="Threads Scroll Area">
+              <div class="content-stretch flex flex-col gap-[12px] items-start relative shrink-0 w-full" data-node-id="1:781" data-name="Recent Sessions">
+                <div class="content-stretch flex items-center justify-between px-[4px] relative shrink-0 w-full" data-node-id="1:782" data-name="Container">
+                  <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:783" data-name="Container">
+                    <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[11px] tracking-[0.55px] uppercase whitespace-nowrap" data-node-id="1:784">
+                      <p class="leading-[14px]">RECENT SESSIONS</p>
+                    </div>
+                  </div>
+                  <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:785" data-name="Container">
+                    <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Regular'] justify-center leading-[0] not-italic relative shrink-0 text-[#c0c7d2] text-[11px] tracking-[0.33px] whitespace-nowrap" data-node-id="1:786">
+                      <p class="leading-[14px]">4 active</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="content-stretch flex flex-col gap-[6px] items-start relative shrink-0 w-full" data-node-id="1:787" data-name="Container">
+                  <div class="bg-[#eff4ff] content-stretch flex gap-[10px] items-start p-[12px] relative rounded-[8px] shrink-0 w-full" data-node-id="1:788" data-name="Button">
+                    <div class="h-[20px] relative shrink-0 w-[18px]" data-node-id="1:789" data-name="Margin">
+                      <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/ef02915d9b03cd03.svg">
+                    </div>
+                    <div class="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative" data-node-id="1:791" data-name="Container">
+                      <div class="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:792" data-name="Container">
+                        <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] w-full" data-node-id="1:793">
+                          <p class="leading-[16px]">Rotational Dynamics Exam Prep</p>
+                        </div>
+                      </div>
+                      <div class="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:794" data-name="Container">
+                        <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[11px] tracking-[0.33px] w-full" data-node-id="1:795">
+                          <p class="leading-[14px]">Active now · Grade 12 Physics</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="content-stretch flex gap-[10px] items-start p-[12px] relative rounded-[8px] shrink-0 w-full" data-node-id="1:796" data-name="Button">
+                    <div class="h-[20px] relative shrink-0 w-[18px]" data-node-id="1:797" data-name="Margin">
+                      <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/92ce5276de5c3d4e.svg">
+                    </div>
+                    <div class="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative" data-node-id="1:799" data-name="Container">
+                      <div class="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:800" data-name="Container">
+                        <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] w-full" data-node-id="1:801">
+                          <p class="leading-[16px]">Calculus Integration Doubts</p>
+                        </div>
+                      </div>
+                      <div class="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:802" data-name="Container">
+                        <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[11px] tracking-[0.33px] w-full" data-node-id="1:803">
+                          <p class="leading-[14px]">Yesterday · Substitution rule</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="content-stretch flex gap-[10px] items-start p-[12px] relative rounded-[8px] shrink-0 w-full" data-node-id="1:804" data-name="Button">
+                    <div class="h-[20px] relative shrink-0 w-[18px]" data-node-id="1:805" data-name="Margin">
+                      <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/2bc3be9bb1054383.svg">
+                    </div>
+                    <div class="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative" data-node-id="1:807" data-name="Container">
+                      <div class="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:808" data-name="Container">
+                        <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] w-full" data-node-id="1:809">
+                          <p class="leading-[16px]">Engineering vs Applied Math</p>
+                        </div>
+                      </div>
+                      <div class="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:810" data-name="Container">
+                        <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[11px] tracking-[0.33px] w-full" data-node-id="1:811">
+                          <p class="leading-[14px]">3 days ago · Career Pathing</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="content-stretch flex gap-[10px] items-start p-[12px] relative rounded-[8px] shrink-0 w-full" data-node-id="1:812" data-name="Button">
+                    <div class="h-[20px] relative shrink-0 w-[18px]" data-node-id="1:813" data-name="Margin">
+                      <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/e7a88dc916aa274b.svg">
+                    </div>
+                    <div class="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative" data-node-id="1:815" data-name="Container">
+                      <div class="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:816" data-name="Container">
+                        <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] w-full" data-node-id="1:817">
+                          <p class="leading-[16px]">Tips for Time Management in Exams</p>
+                        </div>
+                      </div>
+                      <div class="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:818" data-name="Container">
+                        <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[11px] tracking-[0.33px] w-full" data-node-id="1:819">
+                          <p class="leading-[14px]">May 12 · Strategy Guide</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="content-stretch flex gap-[10px] items-start p-[12px] relative rounded-[8px] shrink-0 w-full" data-node-id="1:820" data-name="Button">
+                    <div class="h-[20px] relative shrink-0 w-[18px]" data-node-id="1:821" data-name="Margin">
+                      <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/e4fb11af920e09aa.svg">
+                    </div>
+                    <div class="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative" data-node-id="1:823" data-name="Container">
+                      <div class="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:824" data-name="Container">
+                        <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] w-full" data-node-id="1:825">
+                          <p class="leading-[16px]">Physics Formula Sheet Assistance</p>
+                        </div>
+                      </div>
+                      <div class="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:826" data-name="Container">
+                        <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[11px] tracking-[0.33px] w-full" data-node-id="1:827">
+                          <p class="leading-[14px]">May 09 · Quick reference</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="content-stretch flex flex-col gap-[12px] items-start relative shrink-0 w-full" data-node-id="1:828" data-name="Pre-set Topic categories">
+                <div class="content-stretch flex items-center px-[4px] relative shrink-0 w-full" data-node-id="1:829" data-name="Container">
+                  <div class="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative" data-node-id="1:830" data-name="Container">
+                    <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[11px] tracking-[0.55px] uppercase w-full" data-node-id="1:831">
+                      <p class="leading-[14px]">CURATED EXPLORATION</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="gap-x-[8px] gap-y-[8px] grid grid-cols-[repeat(2,minmax(0,1fr))] grid-rows-[__106px_104px] relative shrink-0 w-full" data-node-id="1:832" data-name="Container">
+                  <div class="bg-[#eff4ff] col-1 content-stretch flex flex-col items-start justify-self-start pb-[28px] pl-[12px] pr-[25.5px] pt-[12px] relative rounded-[8px] row-1 self-start shrink-0" data-node-id="1:833" data-name="Button">
+                    <div class="content-stretch flex flex-col h-[36px] items-start pb-[8px] relative shrink-0 w-[28px]" data-node-id="1:834" data-name="Margin">
+                      <div class="bg-[#c8e6ff] content-stretch flex items-center justify-center relative rounded-[4px] shrink-0 size-[28px]" data-node-id="1:835" data-name="Background">
+                        <div class="relative shrink-0 size-[16px]" data-node-id="1:836" data-name="Container">
+                          <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/cd94eb3135852bd7.svg">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] whitespace-nowrap" data-node-id="1:838">
+                      <p class="leading-[16px]">Exam Strategy</p>
+                    </div>
+                    <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[11px] tracking-[0.33px] whitespace-nowrap" data-node-id="1:839">
+                      <p class="leading-[14px]">Timelines &amp; tactics</p>
+                    </div>
+                  </div>
+                  <div class="bg-[#eff4ff] col-2 content-stretch flex flex-col items-start justify-self-start p-[12px] relative rounded-[8px] row-1 self-start shrink-0" data-node-id="1:840" data-name="Button">
+                    <div class="content-stretch flex flex-col h-[36px] items-start pb-[8px] relative shrink-0 w-[28px]" data-node-id="1:841" data-name="Margin">
+                      <div class="bg-[#baeaff] content-stretch flex items-center justify-center relative rounded-[4px] shrink-0 size-[28px]" data-node-id="1:842" data-name="Background">
+                        <div class="relative shrink-0 size-[16px]" data-node-id="1:843" data-name="Container">
+                          <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/38b73e4042a27f59.svg">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="content-stretch flex flex-col items-start pr-[39.75px] relative shrink-0" data-node-id="1:845" data-name="Container">
+                      <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] whitespace-nowrap" data-node-id="1:846">
+                        <p class="leading-[16px] mb-0">Subject</p>
+                        <p class="leading-[16px]">Explanations</p>
+                      </div>
+                    </div>
+                    <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[11px] tracking-[0.33px] whitespace-nowrap" data-node-id="1:847">
+                      <p class="leading-[14px]">STEM deep-dives</p>
+                    </div>
+                  </div>
+                  <div class="bg-[#eff4ff] col-1 content-stretch flex flex-col items-start justify-self-start p-[12px] relative rounded-[8px] row-2 self-start shrink-0" data-node-id="1:848" data-name="Button">
+                    <div class="content-stretch flex flex-col h-[36px] items-start pb-[8px] relative shrink-0 w-[28px]" data-node-id="1:849" data-name="Margin">
+                      <div class="bg-[#d0e4ff] content-stretch flex items-center justify-center relative rounded-[4px] shrink-0 size-[28px]" data-node-id="1:850" data-name="Background">
+                        <div class="relative shrink-0 size-[16px]" data-node-id="1:851" data-name="Container">
+                          <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/a4dc025ea3f502b1.svg">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] whitespace-nowrap" data-node-id="1:853">
+                      <p class="leading-[16px]">College Guidance</p>
+                    </div>
+                    <div class="content-stretch flex flex-col items-start pr-[45px] relative shrink-0" data-node-id="1:854" data-name="Container">
+                      <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[11px] tracking-[0.33px] whitespace-nowrap" data-node-id="1:855">
+                        <p class="leading-[14px] mb-0">Majors &amp;</p>
+                        <p class="leading-[14px]">prerequisites</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="bg-[#eff4ff] col-2 content-stretch flex flex-col items-start justify-self-start pb-[26px] pl-[12px] pr-[28.47px] pt-[12px] relative rounded-[8px] row-2 self-start shrink-0" data-node-id="1:856" data-name="Button">
+                    <div class="content-stretch flex flex-col h-[36px] items-start pb-[8px] relative shrink-0 w-[28px]" data-node-id="1:857" data-name="Margin">
+                      <div class="bg-[#dee9fc] content-stretch flex items-center justify-center relative rounded-[4px] shrink-0 size-[28px]" data-node-id="1:858" data-name="Background">
+                        <div class="relative shrink-0 size-[16px]" data-node-id="1:859" data-name="Container">
+                          <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/0d8c1e155519ea19.svg">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] whitespace-nowrap" data-node-id="1:861">
+                      <p class="leading-[16px]">Study Motivation</p>
+                    </div>
+                    <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[11px] tracking-[0.33px] whitespace-nowrap" data-node-id="1:862">
+                      <p class="leading-[14px]">Habits &amp; recovery</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-[#e6eeff] content-stretch flex gap-[12px] items-center p-[14px] relative rounded-[8px] shrink-0 w-full" data-node-id="1:863" data-name="Academic Context Pill">
+                <div class="bg-[#00609b] content-stretch flex items-center justify-center relative rounded-[9999px] shrink-0 size-[32px]" data-node-id="1:864" data-name="Background">
+                  <div class="relative shrink-0 size-[16px]" data-node-id="1:865" data-name="Container">
+                    <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/d3e54b28cf15da83.svg">
+                  </div>
+                </div>
+                <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:867" data-name="Container">
+                  <div class="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:868" data-name="Container">
+                    <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[11px] tracking-[0.33px] whitespace-nowrap" data-node-id="1:869">
+                      <p class="leading-[14px]">Alex Rivera (Gr. 12)</p>
+                    </div>
+                  </div>
+                  <div class="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:870" data-name="Container">
+                    <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[11px] tracking-[0.33px] whitespace-nowrap" data-node-id="1:871">
+                      <p class="leading-[14px]">CBSE / AP Physics Tracker Active</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bg-white content-stretch flex flex-[1_0_0] flex-col h-full items-start min-w-px overflow-clip relative rounded-[12px] shadow-[0px_1px_2px_0px_#0000000d]" data-node-id="1:872" data-name="Section - Main Chat Arena">
+            <div class="bg-white content-stretch drop-shadow-[0px_1px_2px_#00000005] flex items-center justify-between px-[24px] py-[16px] relative shrink-0 w-full" data-node-id="1:873" data-name="Header">
+              <div class="content-stretch flex gap-[12px] items-center relative shrink-0" data-node-id="1:874" data-name="Container">
+                <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:875" data-name="Container">
+                  <div class="bg-[#d0e4ff] content-stretch flex items-center justify-center relative rounded-[9999px] shrink-0 size-[40px]" data-node-id="1:876" data-name="Background">
+                    <div class="relative shrink-0 size-[20px]" data-node-id="1:877" data-name="Container">
+                      <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/a3f2b165d4ccedec.svg">
+                    </div>
+                  </div>
+                  <div class="absolute bg-[#006590] bottom-0 content-stretch flex flex-col items-end justify-end right-0 rounded-[9999px] size-[12px]" data-node-id="1:879" data-name="Background">
+                    <div class="bg-[#ffffff00] relative rounded-[9999px] shadow-[0px_0px_0px_2px_white] shrink-0 size-[12px]" data-node-id="1:880" data-name="Overlay+Shadow"></div>
+                  </div>
+                </div>
+                <div class="content-stretch flex flex-col gap-[2px] items-start relative shrink-0" data-node-id="1:881" data-name="Container">
+                  <div class="content-stretch flex gap-[8px] items-center relative shrink-0 w-full" data-node-id="1:882" data-name="Container">
+                    <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:883" data-name="Heading 1">
+                      <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[20px] whitespace-nowrap" data-node-id="1:884">
+                        <p class="leading-[28px]">SmartPath AI Academic Advisor</p>
+                      </div>
+                    </div>
+                    <div class="bg-[#c8e6ff] content-stretch flex flex-col items-start px-[8px] py-[2px] relative rounded-[9999px] shrink-0" data-node-id="1:885" data-name="Background">
+                      <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#001e2e] text-[11px] tracking-[0.33px] whitespace-nowrap" data-node-id="1:886">
+                        <p class="leading-[14px]">v4.2</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="content-stretch flex gap-[8px] items-center relative shrink-0 w-full" data-node-id="1:887" data-name="Container">
+                    <div class="bg-[#006590] relative rounded-[9999px] shrink-0 size-[8px]" data-node-id="1:888" data-name="Background"></div>
+                    <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:889" data-name="Container">
+                      <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Regular'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[14px] whitespace-nowrap" data-node-id="1:890">
+                        <p class="leading-[20px]">Powered by the Gemini API</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="content-stretch flex gap-[8px] items-center relative shrink-0" data-node-id="1:891" data-name="Container">
+                <div class="bg-[#eff4ff] content-stretch flex gap-[8px] items-center px-[12px] py-[6px] relative rounded-[8px] shrink-0" data-node-id="1:892" data-name="Background">
+                  <div class="relative shrink-0 size-[16px]" data-node-id="1:893" data-name="Container">
+                    <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/a9e6ec50d01a0c0c.svg">
+                  </div>
+                  <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:895" data-name="Container">
+                    <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Regular'] justify-center leading-[0] not-italic relative shrink-0 text-[#414750] text-[11px] tracking-[0.33px] whitespace-nowrap" data-node-id="1:896">
+                      <p class="leading-[14px]">STEM Curricula Engine</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="content-stretch flex items-center justify-center relative rounded-[8px] shrink-0 size-[32px]" data-node-id="1:897" data-name="Button - Chat options">
+                  <div class="relative shrink-0 size-[20px]" data-node-id="1:898" data-name="Container">
+                    <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/7aae71c95ac703ff.svg">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="flex-[1_0_0] min-h-px overflow-auto relative w-full" data-node-id="1:900" data-name="Chat Scroll Stream" role="region" aria-label="Example chat conversation" tabindex="0">
+              <div class="absolute content-stretch flex gap-[16px] items-start left-[24px] max-w-[768px] right-[80px] top-[24px]" data-node-id="1:901" data-name="AI Welcome Bubble">
+                <div class="bg-[#d0e4ff] content-stretch flex items-center justify-center relative rounded-[9999px] shrink-0 size-[32px]" data-node-id="1:902" data-name="Background">
+                  <div class="relative shrink-0 size-[18px]" data-node-id="1:903" data-name="Container">
+                    <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/60abb011f086afa4.svg">
+                  </div>
+                </div>
+                <div class="content-stretch flex flex-[1_0_0] flex-col gap-[6px] items-start min-w-px relative self-stretch" data-node-id="1:905" data-name="Container">
+                  <div class="content-stretch flex gap-[8px] items-center relative shrink-0 w-full" data-node-id="1:906" data-name="Container">
+                    <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:907" data-name="Container">
+                      <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] whitespace-nowrap" data-node-id="1:908">
+                        <p class="leading-[16px]">SmartPath Advisor</p>
+                      </div>
+                    </div>
+                    <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:909" data-name="Container">
+                      <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[11px] tracking-[0.33px] whitespace-nowrap" data-node-id="1:910">
+                        <p class="leading-[14px]">09:30 AM</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="bg-[#eff4ff] content-stretch drop-shadow-[0px_1px_1px_#0000000d] flex flex-col items-start p-[16px] relative rounded-bl-[12px] rounded-br-[12px] rounded-tr-[12px] shrink-0 w-full" data-node-id="1:911" data-name="Background+Shadow">
+                    <div class="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:912" data-name="Container">
+                      <p class="chat-example-message" data-node-id="1:913">Hello Alex! I am your SmartPath AI advisor. I have reviewed your current study planner and latest physics marksheet. How can I assist you with your studies or career goals today?</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="absolute content-stretch flex gap-[16px] items-start left-[80px] max-w-[768px] right-[24px] top-[154px]" data-node-id="1:914" data-name="Student Query Bubble">
+                <div class="content-stretch flex flex-[1_0_0] flex-col gap-[6px] items-end min-w-px relative self-stretch" data-node-id="1:915" data-name="Container">
+                  <div class="content-stretch flex gap-[8.01px] items-center relative shrink-0" data-node-id="1:916" data-name="Container">
+                    <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:917" data-name="Container">
+                      <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[11px] tracking-[0.33px] whitespace-nowrap" data-node-id="1:918">
+                        <p class="leading-[14px]">09:32 AM</p>
+                      </div>
+                    </div>
+                    <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:919" data-name="Container">
+                      <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] whitespace-nowrap" data-node-id="1:920">
+                        <p class="leading-[16px]">Alex Rivera</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="bg-[#00609b] content-stretch drop-shadow-[0px_1px_1px_#0000000d] flex flex-col items-start pl-[16px] pr-[34.31px] py-[16px] relative rounded-bl-[12px] rounded-br-[12px] rounded-tl-[12px] shrink-0" data-node-id="1:921" data-name="Background+Shadow">
+                    <p class="chat-example-message text-white" data-node-id="1:922">Can you break down the most common question types in Rotational Dynamics for the upcoming physics entrance exam, and how I should budget my revision time for it?</p>
+                  </div>
+                </div>
+                <div class="bg-[#00609b] content-stretch flex items-center justify-center relative rounded-[9999px] shrink-0 size-[32px]" data-node-id="1:923" data-name="Background">
+                  <div class="relative shrink-0 size-[18px]" data-node-id="1:924" data-name="Container">
+                    <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/7151512f828c44a4.svg">
+                  </div>
+                </div>
+              </div>
+              <div class="absolute content-stretch flex gap-[16px] items-start left-[24px] max-w-[768px] right-[80px] top-[284px]" data-node-id="1:926" data-name="AI Comprehensive Response Card">
+                <div class="content-stretch flex flex-col h-[36px] items-start pt-[4px] relative shrink-0 w-[32px]" data-node-id="1:927" data-name="Margin">
+                  <div class="bg-[#d0e4ff] content-stretch flex items-center justify-center relative rounded-[9999px] shrink-0 size-[32px]" data-node-id="1:928" data-name="Background">
+                    <div class="relative shrink-0 size-[18px]" data-node-id="1:929" data-name="Container">
+                      <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/60abb011f086afa4.svg">
+                    </div>
+                  </div>
+                </div>
+                <div class="content-stretch flex flex-[1_0_0] flex-col gap-[12px] items-start min-w-px relative self-stretch" data-node-id="1:931" data-name="Container">
+                  <div class="content-stretch flex gap-[8px] items-center relative shrink-0 w-full" data-node-id="1:932" data-name="Container">
+                    <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:933" data-name="Container">
+                      <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] whitespace-nowrap" data-node-id="1:934">
+                        <p class="leading-[16px]">SmartPath Advisor</p>
+                      </div>
+                    </div>
+                    <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:935" data-name="Container">
+                      <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[11px] tracking-[0.33px] whitespace-nowrap" data-node-id="1:936">
+                        <p class="leading-[14px]">09:33 AM</p>
+                      </div>
+                    </div>
+                    <div class="bg-[#dee9fc] content-stretch flex flex-col items-start px-[8px] py-[2px] relative rounded-[9999px] shrink-0" data-node-id="1:937" data-name="Background">
+                      <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Regular'] justify-center leading-[0] not-italic relative shrink-0 text-[#00609b] text-[11px] tracking-[0.33px] whitespace-nowrap" data-node-id="1:938">
+                        <p class="leading-[14px]">Exam Strategy &amp; Syllabus Match</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="bg-[#eff4ff] content-stretch drop-shadow-[0px_1px_1px_#0000000d] flex flex-col gap-[20px] items-start p-[24px] relative rounded-bl-[12px] rounded-br-[12px] rounded-tr-[12px] shrink-0 w-full" data-node-id="1:939" data-name="Rich Content Container">
+                    <div class="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:940" data-name="Container">
+                      <p class="chat-example-message" data-node-id="1:941">Based on entrance examination patterns from the last 7 years and your marksheet diagnostic (where angular mechanics scored 74%), Rotational Dynamics typically contributes <strong>8–12%</strong> of total physics weightage.</p>
+                    </div>
+                    <div class="content-stretch flex flex-col gap-[12px] items-start relative shrink-0 w-full" data-node-id="1:942" data-name="1. Core High-Yield Question Archetypes">
+                      <div class="content-stretch flex gap-[8px] items-center relative shrink-0 w-full" data-node-id="1:943" data-name="Container">
+                        <div class="relative shrink-0 size-[20px]" data-node-id="1:944" data-name="Container">
+                          <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/ca8c8ccd690d368c.svg">
+                        </div>
+                        <h2 class="chat-preview-heading" data-node-id="1:946">1. High-Yield Question Archetypes</h2>
+                      </div>
+                      <div class="content-stretch flex gap-[12px] items-start justify-center pt-[4px] relative shrink-0 w-full" data-node-id="1:948" data-name="Container">
+                        <div class="bg-white content-stretch drop-shadow-[0px_1px_1px_#0000000d] flex flex-[1_0_0] flex-col gap-[6px] items-start min-w-px p-[14px] relative rounded-[8px]" data-node-id="1:949" data-name="Background+Shadow">
+                          <div class="content-stretch flex gap-[8px] items-center relative shrink-0 w-full" data-node-id="1:950" data-name="Container">
+                            <div class="relative shrink-0 size-[16px]" data-node-id="1:951" data-name="Container">
+                              <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/7fae3f26997dfbfd.svg">
+                            </div>
+                            <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:953" data-name="Heading 3">
+                              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] whitespace-nowrap" data-node-id="1:954">
+                                <p class="leading-[16px]">Torque &amp; Equilibrium</p>
+                              </div>
+                            </div>
+                          </div>
+                          <p class="chat-preview-copy" data-node-id="1:955">Rigid rod balancing, ladders against friction walls, and pivoting systems. Focus on <code>Στ = 0</code>.</p>
+                        </div>
+                        <div class="bg-white content-stretch drop-shadow-[0px_1px_1px_#0000000d] flex flex-[1_0_0] flex-col gap-[6px] items-start min-w-px pb-[34px] pt-[14px] px-[14px] relative rounded-[8px]" data-node-id="1:961" data-name="Background+Shadow">
+                          <div class="content-stretch flex gap-[8px] items-center relative shrink-0 w-full" data-node-id="1:962" data-name="Container">
+                            <div class="relative shrink-0 size-[16px]" data-node-id="1:963" data-name="Container">
+                              <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/c1394b93b1f12a8a.svg">
+                            </div>
+                            <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:965" data-name="Heading 3">
+                              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] whitespace-nowrap" data-node-id="1:966">
+                                <p class="leading-[16px]">Moment of Inertia</p>
+                              </div>
+                            </div>
+                          </div>
+                          <p class="chat-preview-copy" data-node-id="1:967">Parallel and perpendicular axis theorems, cut-out disks, and composite geometries.</p>
+                        </div>
+                        <div class="bg-white content-stretch drop-shadow-[0px_1px_1px_#0000000d] flex flex-[1_0_0] flex-col gap-[6px] items-start min-w-px pb-[34px] pt-[14px] px-[14px] relative rounded-[8px]" data-node-id="1:969" data-name="Background+Shadow">
+                          <div class="content-stretch flex gap-[8px] items-center relative shrink-0 w-full" data-node-id="1:970" data-name="Container">
+                            <div class="relative shrink-0 size-[16px]" data-node-id="1:971" data-name="Container">
+                              <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/c72a40d43520f9b9.svg">
+                            </div>
+                            <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:973" data-name="Heading 3">
+                              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] whitespace-nowrap" data-node-id="1:974">
+                                <p class="leading-[16px]">Angular Momentum</p>
+                              </div>
+                            </div>
+                          </div>
+                          <p class="chat-preview-copy" data-node-id="1:975">Bullets colliding with suspended bars and rotating turntable problems (<code>L_i = L_f</code>).</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="content-stretch flex flex-col gap-[12px] items-start pt-[8px] relative shrink-0 w-full" data-node-id="1:980" data-name="2. 3-Day Micro Revision Plan">
+                      <div class="content-stretch flex gap-[8px] items-center relative shrink-0 w-full" data-node-id="1:981" data-name="Container">
+                        <div class="relative shrink-0 size-[20px]" data-node-id="1:982" data-name="Container">
+                          <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/a239c1408391bb9c.svg">
+                        </div>
+                        <h2 class="chat-preview-heading" data-node-id="1:984">2. Suggested 3-Day Micro Revision Plan</h2>
+                      </div>
+                      <div class="content-stretch flex flex-col gap-[8px] items-start relative shrink-0 w-full" data-node-id="1:986" data-name="Container">
+                        <div class="bg-white content-stretch flex gap-[12px] items-start p-[12px] relative rounded-[8px] shrink-0 w-full" data-node-id="1:987" data-name="Background">
+                          <div class="content-stretch flex flex-col h-[26px] items-start pt-[2px] relative shrink-0 w-[24px]" data-node-id="1:988" data-name="Margin">
+                            <div class="bg-[#00609b] content-stretch flex items-center justify-center relative rounded-[9999px] shrink-0 size-[24px]" data-node-id="1:989" data-name="Background">
+                              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[11px] text-center text-white tracking-[0.33px] whitespace-nowrap" data-node-id="1:990">
+                                <p class="leading-[14px]">D1</p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative" data-node-id="1:991" data-name="Container">
+                            <div class="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:992" data-name="Container">
+                              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] w-full" data-node-id="1:993">
+                                <p class="leading-[16px]">Foundations &amp; Radius of Gyration (1.5 hrs)</p>
+                              </div>
+                            </div>
+                            <div class="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:994" data-name="Container">
+                              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Regular'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[14px] w-full" data-node-id="1:995">
+                                <p class="leading-[20px]">Derive moments for hollow vs solid spheres, cylinders, and discs with standard cutouts.</p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="bg-white content-stretch flex gap-[12px] items-start p-[12px] relative rounded-[8px] shrink-0 w-full" data-node-id="1:996" data-name="Background">
+                          <div class="content-stretch flex flex-col h-[26px] items-start pt-[2px] relative shrink-0 w-[24px]" data-node-id="1:997" data-name="Margin">
+                            <div class="bg-[#00609b] content-stretch flex items-center justify-center relative rounded-[9999px] shrink-0 size-[24px]" data-node-id="1:998" data-name="Background">
+                              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[11px] text-center text-white tracking-[0.33px] whitespace-nowrap" data-node-id="1:999">
+                                <p class="leading-[14px]">D2</p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative" data-node-id="1:1000" data-name="Container">
+                            <div class="content-stretch flex flex-col items-start mb-[-0.5px] relative shrink-0 w-full" data-node-id="1:1001" data-name="Container">
+                              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] w-full" data-node-id="1:1002">
+                                <p class="leading-[16px]">Pure Rolling on Inclined Plane (2 hrs)</p>
+                              </div>
+                            </div>
+                            <p class="chat-preview-copy" data-node-id="1:1003">Energy conservation: <code>E = ½mv² + ½Iω²</code>. Solve problems about races down an incline.</p>
+                          </div>
+                        </div>
+                        <div class="bg-white content-stretch flex gap-[12px] items-start p-[12px] relative rounded-[8px] shrink-0 w-full" data-node-id="1:1008" data-name="Background">
+                          <div class="content-stretch flex flex-col h-[26px] items-start pt-[2px] relative shrink-0 w-[24px]" data-node-id="1:1009" data-name="Margin">
+                            <div class="bg-[#00609b] content-stretch flex items-center justify-center relative rounded-[9999px] shrink-0 size-[24px]" data-node-id="1:1010" data-name="Background">
+                              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[11px] text-center text-white tracking-[0.33px] whitespace-nowrap" data-node-id="1:1011">
+                                <p class="leading-[14px]">D3</p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative" data-node-id="1:1012" data-name="Container">
+                            <div class="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:1013" data-name="Container">
+                              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[12px] tracking-[0.24px] w-full" data-node-id="1:1014">
+                                <p class="leading-[16px]">Timed Mock Drill (1.5 hrs)</p>
+                              </div>
+                            </div>
+                            <div class="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:1015" data-name="Container">
+                              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Regular'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[14px] w-full" data-node-id="1:1016">
+                                <p class="leading-[20px]">Attempt 15 past-year entrance problems under a strict 45-minute sprint clock.</p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="bg-[#e6eeff] content-stretch flex flex-col gap-[8px] items-start p-[16px] relative rounded-[8px] shrink-0 w-full" data-node-id="1:1017" data-name="3. Immediate Recommended Practice Problems">
+                      <div class="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="1:1018" data-name="Container">
+                        <div class="content-stretch flex gap-[6px] items-center relative shrink-0" data-node-id="1:1019" data-name="Container">
+                          <div class="relative shrink-0 size-[16px]" data-node-id="1:1020" data-name="Container">
+                            <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/4d695c052b570f54.svg">
+                          </div>
+                          <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#00609b] text-[12px] tracking-[0.24px] whitespace-nowrap" data-node-id="1:1022">
+                            <p class="leading-[16px]">Recommended Calibration Questions</p>
+                          </div>
+                        </div>
+                        <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:1023" data-name="Container">
+                          <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Regular'] justify-center leading-[0] not-italic relative shrink-0 text-[#414750] text-[11px] tracking-[0.33px] whitespace-nowrap" data-node-id="1:1024">
+                            <p class="leading-[14px]">Difficulty: Moderate to Hard</p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="[word-break:break-word] content-stretch flex flex-col font-['Liberation_Serif:Regular'] gap-[3.5px] items-start leading-[0] not-italic relative shrink-0 text-[#121c2a] text-[14px] w-full whitespace-nowrap" data-node-id="1:1025" data-name="List">
+                        <div class="content-stretch flex gap-[13px] items-start relative shrink-0 w-full" data-node-id="1:1026" data-name="Item">
+                          <div class="flex flex-col justify-center relative shrink-0" data-node-id="1:1027">
+                            <p class="leading-[20px]"> </p>
+                          </div>
+                          <div class="flex flex-col justify-center relative shrink-0" data-node-id="1:1028">
+                            <p class="leading-[20px]">Find the angular acceleration of a uniform rod released from a horizontal angle θ.</p>
+                          </div>
+                        </div>
+                        <div class="content-stretch flex gap-[13px] items-start relative shrink-0 w-full" data-node-id="1:1029" data-name="Item">
+                          <div class="flex flex-col justify-center relative shrink-0" data-node-id="1:1030">
+                            <p class="leading-[20px]"> </p>
+                          </div>
+                          <div class="flex flex-col justify-center relative shrink-0" data-node-id="1:1031">
+                            <p class="leading-[20px]">A solid cylinder and a spherical shell roll down an incline without slipping. Determine ratio of accelerations.</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="content-center flex flex-wrap gap-[8px] items-center pt-[4px] relative shrink-0 w-full" data-node-id="1:1032" data-name="Quick Follow-up Action Pills">
+                    <div class="bg-[#eff4ff] content-stretch drop-shadow-[0px_1px_1px_#0000000d] flex gap-[6px] items-center px-[12px] py-[6px] relative rounded-[9999px] shrink-0" data-node-id="1:1033" data-name="Button">
+                      <div class="relative shrink-0 size-[15px]" data-node-id="1:1034" data-name="Container">
+                        <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/b3150027a332c331.svg">
+                      </div>
+                      <div class="content-stretch flex flex-col items-center relative shrink-0" data-node-id="1:1036" data-name="Container">
+                        <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#00609b] text-[11px] text-center tracking-[0.33px] whitespace-nowrap" data-node-id="1:1037">
+                          <p class="leading-[14px]">+ Generate 5 practice questions</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="bg-[#eff4ff] content-stretch drop-shadow-[0px_1px_1px_#0000000d] flex gap-[6px] items-center px-[12px] py-[6px] relative rounded-[9999px] shrink-0" data-node-id="1:1038" data-name="Button">
+                      <div class="relative shrink-0 size-[15px]" data-node-id="1:1039" data-name="Container">
+                        <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/30db0da5087da4e8.svg">
+                      </div>
+                      <div class="content-stretch flex flex-col items-center relative shrink-0" data-node-id="1:1041" data-name="Container">
+                        <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#00609b] text-[11px] text-center tracking-[0.33px] whitespace-nowrap" data-node-id="1:1042">
+                          <p class="leading-[14px]">+ Add to today's study planner</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="bg-[#eff4ff] content-stretch drop-shadow-[0px_1px_1px_#0000000d] flex gap-[6px] items-center px-[12px] py-[6px] relative rounded-[9999px] shrink-0" data-node-id="1:1043" data-name="Button">
+                      <div class="relative shrink-0 size-[15px]" data-node-id="1:1044" data-name="Container">
+                        <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/2914bae315673b6a.svg">
+                      </div>
+                      <div class="content-stretch flex flex-col items-center relative shrink-0" data-node-id="1:1046" data-name="Container">
+                        <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#00609b] text-[11px] text-center tracking-[0.33px] whitespace-nowrap" data-node-id="1:1047">
+                          <p class="leading-[14px]">+ Explain Moment of Inertia theorem</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="bg-white content-stretch drop-shadow-[0px_-1px_3px_#00000008] flex flex-col items-start p-[20px] relative shrink-0 w-full" data-node-id="1:1048" data-name="Bottom Input Arena">
+              <div class="content-stretch flex flex-col gap-[8px] items-start relative shrink-0 w-full" data-node-id="1:1049" data-name="Form">
+                <div class="content-stretch flex gap-[8px] items-center px-[16px] py-[10px] relative rounded-[12px] shrink-0 w-full" data-node-id="1:1050" data-name="Background+Shadow">
+                  <div aria-hidden class="absolute bg-[#eff4ff] inset-0 pointer-events-none rounded-[12px]"></div>
+                  <div class="h-[39px] relative shrink-0 w-[32px]" data-node-id="1:1051" data-name="Button - Upload homework problem or notes">
+                    <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/762606d5acf2555d.svg">
+                  </div>
+                  <div class="content-stretch flex items-start p-[6px] relative rounded-[8px] shrink-0" data-node-id="1:1053" data-name="Button - Camera snap homework problem">
+                    <div class="content-stretch flex flex-col items-center relative self-stretch shrink-0" data-node-id="1:1054" data-name="Container">
+                      <div class="relative shrink-0 size-[20px]" data-node-id="1:1055" data-name="Icon">
+                        <div class="absolute inset-[12.5%_8.33%]">
+                          <img alt="" class="block max-w-none size-full" src="assets/figma/1c5e9fc7bfb5e64f.svg">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px overflow-clip py-[7px] relative" data-node-id="1:1056" data-name="Text Input">
+                    <div class="content-stretch flex flex-col items-start overflow-clip pb-px relative shrink-0 w-full" data-node-id="1:1057" data-name="Container">
+                      <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Regular'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[16px] w-full" data-node-id="1:1058">
+                        <p class="leading-[normal]">Ask any academic question, upload homework problem, or ask for study tips...</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="h-[39px] relative shrink-0 w-[32px]" data-node-id="1:1059" data-name="Button - Dictate academic query">
+                    <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/be10fb3a2fe27120.svg">
+                  </div>
+                  <div class="bg-[#00609b] content-stretch flex items-center justify-center relative rounded-[8px] shrink-0 size-[40px]" data-node-id="1:1061" data-name="Button - Send message">
+                    <div class="-translate-y-1/2 absolute bg-[#ffffff00] left-0 rounded-[8px] shadow-[0px_4px_6px_-1px_#0000001a,0px_2px_4px_-2px_#0000001a] size-[40px] top-1/2" data-node-id="1:1062" data-name="Button - Send message:shadow"></div>
+                    <div class="relative shrink-0 size-[20px]" data-node-id="1:1063" data-name="Container">
+                      <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/5b0ba8a9839e58d3.svg">
+                    </div>
+                  </div>
+                  <div class="absolute inset-0 pointer-events-none rounded-[inherit] shadow-[inset_0px_2px_4px_0px_#0000000d]"></div>
+                </div>
+                <div class="content-stretch flex items-center justify-between pt-[4px] px-[8px] relative shrink-0 w-full" data-node-id="1:1065" data-name="Footer micro-meta">
+                  <div class="content-stretch flex gap-[6px] items-center relative shrink-0" data-node-id="1:1066" data-name="Container">
+                    <div class="h-[14px] relative shrink-0 w-[14.02px]" data-node-id="1:1067" data-name="Container">
+                      <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/2998c0d5b72aa558.svg">
+                    </div>
+                    <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[11px] tracking-[0.33px] whitespace-nowrap" data-node-id="1:1069">
+                      <p class="leading-[14px]">Messages and recent replies are sent to Gemini.</p>
+                    </div>
+                  </div>
+                  <p class="chat-key-hint" data-node-id="1:1070">Press <kbd>Enter</kbd> to submit</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bg-[#eff4ff] content-stretch drop-shadow-[0px_-1px_3px_#00000005] flex flex-col items-start relative shrink-0 w-full" data-node-id="1:1075" data-name="Footer">
+        <div class="content-stretch flex items-center justify-between max-w-[1280px] px-[48px] py-[24px] relative shrink-0 w-full" data-node-id="1:1076" data-name="Container">
+          <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:1077" data-name="Container">
+            <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Regular'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[14px] whitespace-nowrap" data-node-id="1:1078">
+              <p class="leading-[20px]">© 2025 SmartPath AI. Empowering intelligent educational pathways.</p>
+            </div>
+          </div>
+          <div class="content-center flex flex-wrap gap-[16px] items-center relative shrink-0" data-node-id="1:1079" data-name="Container">
+            <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:1080" data-name="Link">
+              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[12px] tracking-[0.24px] whitespace-nowrap" data-node-id="1:1081">
+                <p class="leading-[16px]">About Us</p>
+              </div>
+            </div>
+            <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:1082" data-name="Link">
+              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[12px] tracking-[0.24px] whitespace-nowrap" data-node-id="1:1083">
+                <p class="leading-[16px]">Contact Support</p>
+              </div>
+            </div>
+            <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:1084" data-name="Link">
+              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[12px] tracking-[0.24px] whitespace-nowrap" data-node-id="1:1085">
+                <p class="leading-[16px]">Privacy Policy</p>
+              </div>
+            </div>
+            <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:1086" data-name="Link">
+              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#717881] text-[12px] tracking-[0.24px] whitespace-nowrap" data-node-id="1:1087">
+                <p class="leading-[16px]">Terms of Service</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="absolute bg-[#00609b] content-stretch drop-shadow-[0px_1px_4px_#0000000a] flex flex-col items-start left-0 right-0 top-0" data-node-id="1:1088" data-name="Header">
+        <div class="content-stretch flex h-[64px] items-center justify-between max-w-[1280px] px-[48px] relative shrink-0 w-full" data-node-id="1:1089" data-name="Container">
+          <div class="content-stretch flex gap-[8px] items-center relative shrink-0" data-node-id="1:1090" data-name="Container">
+            <div class="h-[32px] max-w-[261.8900146484375px] relative shrink-0 w-[140.44px]" data-node-id="1:1091" data-name="SmartPath AI Logo"></div>
+            <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:1092" data-name="Container">
+              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[20px] text-white tracking-[-0.5px] whitespace-nowrap" data-node-id="1:1093">
+                <p class="leading-[28px]">SmartPath AI</p>
+              </div>
+            </div>
+          </div>
+          <div class="content-stretch flex gap-[4px] items-center relative shrink-0" data-node-id="1:1094" data-name="Nav">
+            <div class="content-stretch flex flex-col items-start px-[16px] py-[8px] relative rounded-[8px] shrink-0" data-node-id="1:1095" data-name="Link">
+              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#ffffffe6] text-[14px] tracking-[0.14px] whitespace-nowrap" data-node-id="1:1096">
+                <p class="leading-[20px]">Home</p>
+              </div>
+            </div>
+            <div class="content-stretch flex flex-col items-start px-[16px] py-[8px] relative rounded-[8px] shrink-0" data-node-id="1:1097" data-name="Link">
+              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#ffffffe6] text-[14px] tracking-[0.14px] whitespace-nowrap" data-node-id="1:1098">
+                <p class="leading-[20px]">Dashboard</p>
+              </div>
+            </div>
+            <div class="content-stretch flex flex-col items-start px-[16px] py-[8px] relative rounded-[8px] shrink-0" data-node-id="1:1099" data-name="Link">
+              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#ffffffe6] text-[14px] tracking-[0.14px] whitespace-nowrap" data-node-id="1:1100">
+                <p class="leading-[20px]">AI Career Guidance</p>
+              </div>
+            </div>
+            <div class="content-stretch flex flex-col items-start px-[16px] py-[8px] relative rounded-[8px] shrink-0" data-node-id="1:1101" data-name="Link">
+              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#ffffffe6] text-[14px] tracking-[0.14px] whitespace-nowrap" data-node-id="1:1102">
+                <p class="leading-[20px]">AI Study Planner</p>
+              </div>
+            </div>
+            <div class="bg-[#2879ba] content-stretch drop-shadow-[0px_1px_1px_#0000000d] flex flex-col items-start px-[16px] py-[8px] relative rounded-[8px] shrink-0" data-node-id="1:1103" data-name="Link">
+              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#fdfcff] text-[16px] whitespace-nowrap" data-node-id="1:1104">
+                <p class="leading-[24px]">AI Chat Advisor</p>
+              </div>
+            </div>
+            <div class="content-stretch flex flex-col items-start px-[16px] py-[8px] relative rounded-[8px] shrink-0" data-node-id="1:1105" data-name="Link">
+              <div class="[word-break:break-word] flex flex-col font-['Liberation_Serif:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#ffffffe6] text-[14px] tracking-[0.14px] whitespace-nowrap" data-node-id="1:1106">
+                <p class="leading-[20px]">Marksheet Analysis</p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-[#2879ba] content-stretch flex items-center justify-center relative rounded-[9999px] shrink-0 size-[32px]" data-node-id="1:1107" data-name="Button - Profile">
+            <div class="bg-[#00609b] content-stretch flex items-center justify-center relative rounded-[9999px] shrink-0 size-[32px]" data-node-id="1:1108" data-name="Background">
+              <div class="relative shrink-0 size-[18px]" data-node-id="1:1109" data-name="Container">
+                <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/figma/986cb32fc1719adb.svg">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+</body></html>

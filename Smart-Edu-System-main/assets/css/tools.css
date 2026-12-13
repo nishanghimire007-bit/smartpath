@@ -1,0 +1,26 @@
+.planner-tool,.career-tool{display:block;height:auto;min-height:100vh;padding:0 0 30px;color:#211a3d;background:#faf8fd;--text:#211a3d;--muted:#625a77;--card:#fff;--card2:#f6f0ff;--border:#e5dff0;--border2:#ddd4eb;--stroke:#e5dff0;--accent:#6037c2;--accent1:#6037c2;--accent2:#8658db;--accentSoft:#eae0fa;--accentSoft2:#f2ebfc;--shadow:0 12px 35px #3424520f}
+.planner-tool::before{display:none}
+.planner-tool .container,.career-tool .container{width:min(1100px,calc(100% - 40px));margin:0 auto;padding:0}
+.planner-tool .hero{display:block;margin:0;min-height:0;background:#ece4fb;border-radius:0;color:#211a3d}
+.planner-tool .shell,.career-tool .card,.career-tool .card:hover{background:#fff;box-shadow:var(--shadow);transform:none}
+.planner-tool .input,.career-tool input{background:white;color:#211a3d;border-color:#d5cae4}
+.planner-tool .input::placeholder,.career-tool input::placeholder{color:#706781;opacity:1}
+.planner-tool .btn-primary,.career-tool .btn,.planner-tool .primary,.career-tool .primary{background:#6037c2;color:white}
+.planner-tool .tabBtn,.planner-tool .btn-ghost,.planner-tool .removeBtn{color:#4d25a8;background:#f0eafb}
+.planner-tool .tabBtn.active{color:white;background:#6037c2}
+.planner-tool .greeting,.planner-tool .note,.planner-tool .box,.planner-tool .stat{background:#f8f4fe}
+.planner-tool table{display:block;overflow-x:auto;max-width:100%}
+.planner-tool #planner-status,.planner-tool #upload-status{color:#5a347c}
+.planner-tool #planner-status:empty,.planner-tool #upload-status:empty{display:none}
+.career-tool .field label,.career-tool .small,.career-tool p{color:#625a77}
+.career-tool .pill{color:#4d25a8;background:#f0eafb}
+@media(max-width:760px){.planner-tool .container,.career-tool .container{width:calc(100% - 28px)}.career-tool .span6{grid-column:span 12}.tool-links{align-items:flex-start}}
+
+.planner-tool .chartWrap{overflow-x:auto;border-color:#e5dff0;background:#fff}
+.planner-tool .chartWrap canvas{max-width:none}
+
+.planner-tool .container,.career-tool .container{margin-block:24px}
+.career-tool .site-header .nav{margin-bottom:0;padding:0;border:0;box-shadow:none;backdrop-filter:none;background:transparent}
+.career-tool .site-header nav a{color:var(--muted)}
+.career-tool .site-header nav a[aria-current]{color:var(--deep)}
+@media(max-width:760px){.planner-tool .container,.career-tool .container{margin-block:16px}}

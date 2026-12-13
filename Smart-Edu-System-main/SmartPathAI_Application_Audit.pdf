@@ -1,0 +1,241 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 4 /Kids [7 0 R 10 0 R 14 0 R 16 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 5107 >>
+stream
+BT /F2 28 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 788 Tm (SmartPath AI Application Audit) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 744.3 Tm (Source-code review and local verification | 13 December 2026) Tj ET
+BT /F2 15.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 721.0999999999999 Tm (Executive assessment) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 693.8999999999999 Tm (The study planner, career recommender, quiz and dashboard are suitable for further prototype) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 679.6999999999998 Tm (development. Fix unsafe career result rendering and planner input handling before an external) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 665.4999999999998 Tm (demonstration. Keep public chat disabled until the API boundary, deployment and data-handling) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 651.2999999999997 Tm (controls pass verification. All findings are open as of this review.) Tj ET
+BT /F2 15.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 628.0999999999997 Tm (Scope and method) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 600.8999999999996 Tm (Reviewed index.html, dashboard.html, study_planner.html, career_ai.html, chat.html, server.js,) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 586.6999999999996 Tm (chat.js, package.json and README.md, plus the linked stylesheet. Matched normal entry points) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 572.4999999999995 Tm (to the code that handles quiz choices, marks, recommendations and chat. Compiled all five inline) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 558.2999999999995 Tm (scripts and ran selected source code with synthetic inputs in a JavaScript sandbox. Chat) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 544.0999999999995 Tm (checks used stubbed fetch and DOM objects. No deployed site, paid API, real student records or) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 529.8999999999994 Tm (exploit payloads were used. Mobile layout, assistive technology, resolved dependency advisories) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 515.6999999999994 Tm (and live deployment controls remain unverified.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 492.4999999999994 Tm (High findings block the affected release. Medium findings can materially affect decisions,) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 478.2999999999994 Tm (reliability or user access. Low findings are documentation or usability issues with limited) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 464.0999999999994 Tm (immediate impact.) Tj ET
+BT /F2 15.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 440.8999999999994 Tm (Architecture and data flow) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 413.6999999999994 Tm (The landing quiz recommends a link to one of two static tools. The dashboard provides direct) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 399.49999999999943 Tm (links and study tips. The browser runs planner import and grading logic, and it ranks careers) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 385.29999999999944 Tm (from a six-path catalogue. The planner persists optional name fields locally. Chat keeps) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 371.09999999999945 Tm (conversation history in memory and sends it to the same-origin POST /api/chat route. The) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 356.89999999999947 Tm (Express entry point forwards the history to the OpenAI Responses API with a server-side key.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 342.6999999999995 Tm (The root-level chat.js exports a second handler. The supplied npm start script starts server.js) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 328.4999999999995 Tm (only. The core tools make no model requests.) Tj ET
+BT /F2 15.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 305.2999999999995 Tm (High priority findings) Tj ET
+BT /F2 12.4 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 278.0999999999995 Tm (H1 Unsafe rendering of career form values) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 255.9999999999995 Tm (Evidence. career_ai.html:245\226297 inserts free-form interests, subject and skills into a string) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 241.7999999999995 Tm (passed to innerHTML. The affected DOM sink is confirmed by inspection. Reachability through) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 227.5999999999995 Tm (other sources and real-world exploitation were outside this review.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 207.39999999999952 Tm (Fix and verify. Build the results with DOM nodes and assign user values through textContent.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 193.19999999999953 Tm (Confirm that markup-like text displays literally and that the result structure remains intact.) Tj ET
+BT /F1 9.6 Tf 0.08 0.29 0.49 rg 1 0 0 1 50 178.99999999999955 Tm (OWASP DOM guidance) Tj ET
+0.8 0.84 0.88 RG 0.6 w 50 32 m 545 32 l S
+BT /F1 8.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 19 Tm (SmartPath AI  |  Application audit) Tj ET
+BT /F1 8.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 520 19 Tm (1 / 4) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 176.99999999999955 151.85599999999994 189.99999999999955] /Border [0 0 0] /A << /S /URI /URI (https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html) >> >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R /Annots [6 0 R] >>
+endobj
+8 0 obj
+<< /Length 6220 >>
+stream
+BT /F2 12.4 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 788 Tm (H2 Paid chat is exposed without application-level usage limits) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 765.9 Tm (Evidence. server.js:19\22657 caps overall JSON size and response output tokens. The route has no) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 751.6999999999999 Tm (application-level access restriction, rate limit, concurrency cap or upstream timeout. Message) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 737.4999999999999 Tm (validation accepts any string role and does not cap history length or require the latest message) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 723.2999999999998 Tm (to be a user turn. chat.js:1\22629 checks that messages is an array and forwards it.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 709.0999999999998 Tm (Infrastructure controls, if any, were not supplied.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 688.8999999999997 Tm (Fix and verify. Restrict access for the pilot. Enforce expected roles and server-owned) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 674.6999999999997 Tm (instructions, message and history budgets, per-client limits, concurrency and timeouts. Apply) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 660.4999999999997 Tm (spending alerts and an enforceable budget strategy. Use a mock provider to verify invalid or) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 646.2999999999996 Tm (over-limit requests are handled before any upstream call.) Tj ET
+BT /F1 9.6 Tf 0.08 0.29 0.49 rg 1 0 0 1 50 632.0999999999996 Tm (OWASP API resource consumption) Tj ET
+BT /F2 12.4 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 604.0999999999996 Tm (H3 Static file scope and upstream errors are too broad) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 581.9999999999995 Tm (Evidence. server.js:22\22623 serves the process working directory. Running from the project) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 567.7999999999995 Tm (directory makes ordinary files within it eligible for static serving. Actual deployed files and) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 553.5999999999995 Tm (exposure were not assessed. server.js:60\22662 and 84\22686 and chat.js:31\22651 return raw) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 539.3999999999994 Tm (upstream or exception messages.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 519.1999999999994 Tm (Fix and verify. Serve an explicit public asset directory and keep server code, configuration and) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 504.9999999999994 Tm (audit artifacts outside it. Map failures to a small set of stable public error responses with) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 490.7999999999994 Tm (redacted internal diagnostics. Verify the intended public asset inventory and error contract in) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 476.5999999999994 Tm (staging.) Tj ET
+BT /F2 12.4 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 453.3999999999994 Tm (H4 Planner can silently change invalid scores or generate an invalid report) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 431.2999999999994 Tm (Evidence. study_planner.html:642\226645 and 1026\2261072 convert missing or nonnumeric marks) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 417.0999999999994 Tm (to 0, clamp out-of-range values and accept numeric prefixes. Local checks confirmed 105) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 402.8999999999994 Tm (becomes 100, 65abc becomes 65 and missing CSV or JSON marks become 0. The upload-side) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 388.6999999999994 Tm (Analyze button reads current rows without running normal form validation at lines) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 374.49999999999943 Tm (1130\2261138. Blank scores can become NaN at lines 880\226910, and the empty-subject guard) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 360.29999999999944 Tm (cannot detect a subject already replaced by the fallback label.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 340.09999999999945 Tm (Fix and verify. Use one strict validator before either analysis path. Reject malformed or) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 325.89999999999947 Tm (out-of-range scores with row-specific feedback and preserve valid zeroes. Validate both CSV) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 311.6999999999995 Tm (and JSON structure, document the supported CSV dialect, and bound file size and row count) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 297.4999999999995 Tm (before building rows.) Tj ET
+BT /F2 15.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 274.2999999999995 Tm (Medium and low priority findings) Tj ET
+BT /F2 12.4 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 247.0999999999995 Tm (M1 Planner priorities, weak subjects and time guidance disagree) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 224.99999999999952 Tm (Evidence. study_planner.html:716\226768 assigns 120 daily minutes below 40 but lists activities) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 210.79999999999953 Tm (totaling 100 minutes. With at least four rows, the two lowest marks are always added to the) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 196.59999999999954 Tm (weak list. A local check with 90, 91, 92 and 93 labeled 90 and 91 as weak. At lines 898\226941) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 182.39999999999955 Tm (the workload grows with subject count and the grade is calculated from the overall percentage.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 162.19999999999956 Tm (Fix and verify. Separate relative rankings from threshold-based weak-subject warnings,) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 147.99999999999957 Tm (reconcile activity totals, and show the assumptions behind suggested time and aggregate grade.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 133.79999999999959 Tm (Cover both strong and weak profiles and a constrained daily time budget.) Tj ET
+0.8 0.84 0.88 RG 0.6 w 50 32 m 545 32 l S
+BT /F1 8.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 19 Tm (SmartPath AI  |  Application audit) Tj ET
+BT /F1 8.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 520 19 Tm (2 / 4) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 630.0999999999996 207.91999999999987 643.0999999999996] /Border [0 0 0] /A << /S /URI /URI (https://api-security.owasp.org/editions/2023/en/0xa4-unrestricted-resource-consumption/) >> >>
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R /Annots [9 0 R] >>
+endobj
+11 0 obj
+<< /Length 6628 >>
+stream
+BT /F2 12.4 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 788 Tm (M2 Career rankings imply support where no match was found) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 765.9 Tm (Evidence. career_ai.html:80\226243 uses base scores, substring rules and a top-three cutoff. An) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 751.6999999999999 Tm (unrelated profile returned Software Developer, Data Analyst and Business Analyst at 40, 35) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 737.4999999999999 Tm (and 35 with no matched reasons. Only software, data and AI have explicit skill-gap rules. Lines) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 723.2999999999998 Tm (259\226266 present a generic fit explanation when no rule matched.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 703.0999999999998 Tm (Fix and verify. Show weak or incomplete matches explicitly. Define matching and tie behavior,) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 688.8999999999997 Tm (distinguish preset scores from supporting evidence and review catalogue coverage with the) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 674.6999999999997 Tm (intended audience. Verify expected top results and reasons with agreed student profiles.) Tj ET
+BT /F2 12.4 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 651.4999999999997 Tm (M3 Chat replies can arrive out of order or reappear after clearing) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 629.3999999999996 Tm (Evidence. chat.html:208\226261 disables the Send button while waiting, but pressing Enter calls) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 615.1999999999996 Tm (send directly without an in-flight guard. Clear resets local state without cancelling or) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 600.9999999999995 Tm (invalidating the pending request. Local stubs confirmed two simultaneous sends and a late reply) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 586.7999999999995 Tm (appearing after Clear.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 566.5999999999995 Tm (Fix and verify. Allow one active send, define cancellation or stale-response handling on Clear,) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 552.3999999999994 Tm (and keep UI, conversation history and pending state synchronized. Check Enter and click, clear) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 538.1999999999994 Tm (during a request, network failure and a successful retry.) Tj ET
+BT /F2 12.4 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 514.9999999999993 Tm (M4 Student data handling needs clearer controls) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 492.8999999999993 Tm (Evidence. study_planner.html:648\226696 keeps first, middle and last names in localStorage. The) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 478.6999999999993 Tm (planner reset at lines 860\226871 does not clear those names. chat.html:194\226235 resends) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 464.4999999999993 Tm (conversation history and server.js:47\22657 forwards it. The forwarding code does not set) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 450.29999999999933 Tm (explicit provider storage behavior.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 430.09999999999934 Tm (Fix and verify. Make name persistence opt-in or remove it, and provide a clear profile action if) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 415.89999999999935 Tm (retained. Explain third-party chat processing before use. Verify the deployed provider settings) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 401.69999999999936 Tm (and disclose what Clear does in the browser. Check with synthetic records.) Tj ET
+BT /F1 9.6 Tf 0.08 0.29 0.49 rg 1 0 0 1 50 387.4999999999994 Tm (OpenAI API data controls) Tj ET
+BT /F2 12.4 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 359.4999999999994 Tm (M5 Form names and dynamic status need accessibility verification) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 337.39999999999935 Tm (Evidence. index.html:369\226385 and career_ai.html:31\22645 display labels without a for) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 323.19999999999936 Tm (association or nesting the controls. Planner row controls rely on placeholders at) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 308.9999999999994 Tm (study_planner.html:839\226845. Chat updates status and messages in chat.html:198\226206) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 294.7999999999994 Tm (without a live announcement mechanism in that path.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 274.5999999999994 Tm (Fix and verify. Associate labels programmatically, add appropriate live status announcements) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 260.3999999999994 Tm (and verify focus on errors and results. Test by keyboard and screen reader, including file) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 246.19999999999942 Tm (selection and chart access through the existing results table.) Tj ET
+BT /F1 9.6 Tf 0.08 0.29 0.49 rg 1 0 0 1 50 231.99999999999943 Tm (W3C form labeling guidance) Tj ET
+BT /F2 12.4 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 203.99999999999943 Tm (M6 Deployment and dependency state are not reproducible) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 181.89999999999944 Tm (Evidence. package.json defines npm start and an Express version range. The supplied directory) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 167.69999999999945 Tm (has no lockfile, runtime version policy, application tests or deployment configuration.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 153.49999999999946 Tm (README.md provides a title only. chat.html:220 depends on a same-origin route, and server.js) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 139.29999999999947 Tm (and chat.js have different validation and model configuration.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 119.09999999999947 Tm (Fix and verify. Document one supported chat deployment, static-only operation, runtime version) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 104.89999999999947 Tm (and configuration names. Commit a lockfile with the application, use reproducible installs and) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 90.69999999999946 Tm (review resolved advisories. Verify setup from a clean copy and check route behavior with chat) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 76.49999999999946 Tm (enabled and disabled.) Tj ET
+0.8 0.84 0.88 RG 0.6 w 50 32 m 545 32 l S
+BT /F1 8.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 19 Tm (SmartPath AI  |  Application audit) Tj ET
+BT /F1 8.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 520 19 Tm (3 / 4) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 385.4999999999994 165.39199999999994 398.4999999999994] /Border [0 0 0] /A << /S /URI /URI (https://developers.openai.com/api/docs/guides/your-data) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 229.99999999999943 177.00799999999992 242.99999999999943] /Border [0 0 0] /A << /S /URI /URI (https://www.w3.org/WAI/tutorials/forms/labels/) >> >>
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R /Annots [12 0 R 13 0 R] >>
+endobj
+15 0 obj
+<< /Length 3997 >>
+stream
+BT /F2 12.4 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 788 Tm (L1 Chat has no discovery path from the main screens) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 765.9 Tm (Evidence. index.html and dashboard.html link to the dashboard, planner and career tool. Chat) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 751.6999999999999 Tm (links back to the dashboard and home in chat.html:154\226155, but the supplied main screens) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 737.4999999999999 Tm (provide no link into chat.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 717.2999999999998 Tm (Fix and verify. If chat passes its release checks, expose a clear opt-in entry point and test) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 703.0999999999998 Tm (navigation. For a core-only release, document that chat is disabled.) Tj ET
+BT /F2 15.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 679.8999999999997 Tm (Verification record) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 652.6999999999997 Tm (PASS | Compiled inline JavaScript for all five HTML pages. This verifies syntax only.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 629.4999999999997 Tm (PASS | Exercised 16 goal and confidence combinations with stubbed DOM controls.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 615.2999999999996 Tm (Recommendations and incomplete-state links matched the implemented routing rules.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 592.0999999999996 Tm (PASS | Study planner time thresholds returned 120, 60, 60 and 30 minutes for scores 39, 40,) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 577.8999999999995 Tm (60 and 61.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 554.6999999999995 Tm (FAIL | Planner import accepted missing, out-of-range and malformed scores. Four strong) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 540.4999999999994 Tm (scores produced two weak-subject labels.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 517.2999999999994 Tm (FAIL | An unrelated career profile showed three baseline-only recommendations.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 494.0999999999994 Tm (FAIL | Stubbed chat allowed overlapping sends and repopulated the transcript after Clear.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 470.8999999999994 Tm (PENDING | Full browser workflows, assistive technology, clean install, dependency review,) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 456.6999999999994 Tm (Express integration, upstream response handling and production configuration.) Tj ET
+BT /F2 15.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 433.49999999999943 Tm (Release checks) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 406.29999999999944 Tm (1. Core demonstration. Close H1 and H4. Verify manual entry, CSV and JSON import, chart and) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 392.09999999999945 Tm (table agreement, career output and all quiz routes in a browser.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 368.89999999999947 Tm (2. Student pilot. Resolve M1 through M5 as applicable to enabled features. Review the) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 354.6999999999995 Tm (catalogue with pilot users and complete keyboard and screen-reader checks. Use synthetic data) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 340.4999999999995 Tm (until privacy controls are verified.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 317.2999999999995 Tm (3. Chat deployment. Close H2 and H3 and verify M3, M4 and M6 on the supported deployment.) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 303.0999999999995 Tm (Confirm usage limits, timeout handling, safe errors and opt-in access before making chat) Tj ET
+BT /F1 10.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 288.8999999999995 Tm (publicly reachable.) Tj ET
+0.8 0.84 0.88 RG 0.6 w 50 32 m 545 32 l S
+BT /F1 8.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 50 19 Tm (SmartPath AI  |  Application audit) Tj ET
+BT /F1 8.5 Tf 0.10 0.15 0.20 rg 1 0 0 1 520 19 Tm (4 / 4) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R /Annots [] >>
+endobj
+17 0 obj
+<< /Title (SmartPath AI Application Audit) >>
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000136 00000 n 
+0000000233 00000 n 
+0000000335 00000 n 
+0000005494 00000 n 
+0000005740 00000 n 
+0000005898 00000 n 
+0000012170 00000 n 
+0000012413 00000 n 
+0000012572 00000 n 
+0000019253 00000 n 
+0000019465 00000 n 
+0000019670 00000 n 
+0000019838 00000 n 
+0000023888 00000 n 
+0000024043 00000 n 
+trailer
+<< /Size 18 /Root 1 0 R /Info 17 0 R >>
+startxref
+24105
+%%EOF

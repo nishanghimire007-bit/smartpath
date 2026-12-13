@@ -1,0 +1,8 @@
+{
+  "$schema": "https://railway.com/railway.schema.json",
+  "deploy": {
+    "startCommand": "node init-database.js && node server.js",
+    "healthcheckPath": "/api/health",
+    "healthcheckTimeout": 120
+  }
+}
